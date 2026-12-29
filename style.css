@@ -1,0 +1,37 @@
+/* score on the left, balls on the right */
+.board { display: grid; grid-template-columns: 210px 1fr; gap: 40px; align-items: center;
+  border-block: 2px solid #16202B; padding: 28px 0; }
+.score { font-size: 128px; font-weight: 750; font-stretch: 75%; line-height: .8;
+  font-variant-numeric: tabular-nums; }
+.after { margin-top: 18px; color: #55626F; }
+
+.over { margin-bottom: 18px; }
+.over:last-child { margin-bottom: 0; }
+.bowler { color: #55626F; font-size: 15px; margin-bottom: 8px; }
+.balls { display: flex; gap: 8px; }
+
+/* one circle = one ball */
+.ball { width: 46px; height: 46px; border-radius: 50%; box-sizing: border-box;
+  display: grid; place-items: center; font-weight: 650; font-size: 18px;
+  border: 1.5px solid #8492A0; }
+.ball.boundary { background: #1F5FD0; border-color: #1F5FD0; color: #FFFFFF; }
+.ball.now { outline: 2px solid #16202B; outline-offset: 2px; }
+.ball.waiting { border: 1.5px dashed #CBD3DC; color: transparent; }
+
+.comment { padding: 18px 0; font-size: 20px; border-bottom: 1px solid #CBD3DC; }
+.comment b { font-weight: 700; }
+.comment .where { color: #55626F; margin-right: 10px; font-variant-numeric: tabular-nums; }
+
+.batters { padding: 24px 0 4px; }
+.batter { display: grid; grid-template-columns: 90px 1fr; align-items: center; margin-bottom: 10px; }
+.line { display: flex; align-items: center; gap: 10px; }
+.bar { height: 14px; background: #1F5FD0; border-radius: 0 4px 4px 0; }
+.runs { font-weight: 650; font-variant-numeric: tabular-nums; }
+
+@media (max-width: 640px) {
+  .board { grid-template-columns: 1fr; gap: 26px; }
+  .score { font-size: 104px; }
+  .ball { width: 42px; height: 42px; }
+  .balls { gap: 6px; }
+  .comment { font-size: 18px; }
+}

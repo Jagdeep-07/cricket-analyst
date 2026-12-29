@@ -1,0 +1,9 @@
+[theme]
+base = "light"
+primaryColor = "#1F5FD0"
+backgroundColor = "#F2F4F7"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#16202B"
+borderColor = "#CBD3DC"
+showWidgetBorder = true
+font = "Archivo:https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&display=swap"
